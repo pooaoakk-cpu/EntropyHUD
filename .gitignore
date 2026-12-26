@@ -1,0 +1,13 @@
+*.log
+*.dat
+*.tmp
+*.b64
+layout.txt
+Reports/
+Gamelogs/
+*.user
+.vs/
+bin/
+obj/
+*.exe
+*.zip
